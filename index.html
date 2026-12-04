@@ -50,7 +50,7 @@
 				let count = 0;
 				let timerId = null;
 				try {
-					count = Number(localstorage.getItem("done")) || 0;
+					count = Number(localStorage.getItem("done")) || 0;
 				}catch (e) {}
 				showCount();
 				function showCount () {
