@@ -5,6 +5,9 @@ A tiny website for when you keep procrastinating. Type the task you are avoiding
 Type a task you're avoiding
 Click on the button below "Make it tiny".
 And get one small step to start with.
+There is a timer of 2 minutes which you can start with.
+Then, you press the down button and it counts the tasks you are done with
+As you go, it gives you encouragements as well.
 ## Built with:
 HTML
 CSS 
