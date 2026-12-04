@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<body>
+	<h1>JustOneStep at a time!😊</h1>
+		<style>
+			body {
+				text-align: center;
+				font-family: Inter, Lato;
+				background-color: #87cefa;
+			}
+			h1{
+				font-family: Inter, Lato, Sans-Serif
+			}
+			input{
+				padding: 10px;
+				font-size: 16px;
+				border-radius: 10px;
+				border: 1px solid #ccc;
+			}
+			button {
+				background-color: #ff8c42;
+				color: white;
+				border: none;
+				border-radius: 20px;
+				padding: 10px 20px;
+				font-size: 16px;
+				margin-top: 10px;
+			}
+			button-hover {
+				background-color: #e5732a
+			}
+			#result {
+				font-size: 24px;
+				font-weight: bold;
+			}
+			</style>
+			</head>
+			<body>
+			<input id="task" placeholder="What are you avoiding?">
+			<button id="go">Make it tiny</button>
+			<p id="result"></p>
+			<script>
+				let lastStep = "";
+				document.getElementById("go").onclick = function (){
+					let task= document.getElementById("task").value;
+					let library= {
+						clean: ["Pick up 5 pieces of trash", "Put three things back to where they belong","Clear just one surface"],
+						study: ["Open the book and read one paragraph", "Write the title of the assignment", "Set a 5 minute timer and read"],
+						laundry: ["Put 5 clothes in the basket","Start one load"],
+						general: ["Set a timer for 2 minutes and do the work", "Do the smallest possible part"],
+					}
+					let steps = library.general;
+					for (let key in library) {
+						if (task.toLowerCase().includes(key)) {
+							steps=library[key];
+						}
+					}
+					let pick=Math.floor(Math.random()*steps.length);
+					while (steps[pick] === lastStep && steps.length > 1) {
+						pick=Math.floor(Math.random () * steps.length);
+					}
+					lastStep = steps[pick];
+					document.getElementById("result").innerText = task + " : " +steps[pick];
+					};
+				 </script>
+				</body>
+				</html>
+
+
+
+
+	   
