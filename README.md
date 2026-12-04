@@ -11,7 +11,3 @@ CSS
 JavaScript
 ## Why I made it
 Starting is the hardest part of a task. This website makes that starting so small so its easy to begin with.
-## Future Ideas
-- 2 minute timer
-- A done counter to track tiny steps
-- More categories and steps
